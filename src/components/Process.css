@@ -1,0 +1,116 @@
+.process {
+  padding: 8rem 4rem;
+  background: var(--charcoal);
+}
+
+.process-inner { max-width: 900px; margin: 0 auto; }
+
+.process-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.process-header .section-label { color: var(--gold-light); }
+.process-header .section-title { color: var(--white); }
+.process-header em { font-style: italic; color: var(--gold); }
+
+.process-sub {
+  color: rgba(255,255,255,0.45);
+  font-weight: 300;
+  max-width: 420px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.process-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.process-step {
+  display: grid;
+  grid-template-columns: 70px 1px 1fr;
+  gap: 0 2rem;
+  align-items: start;
+  position: relative;
+}
+
+.step-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--gold);
+  line-height: 1;
+  opacity: 0.6;
+  padding-top: 0.25rem;
+  text-align: right;
+}
+
+.step-connector {
+  width: 1px;
+  height: 100%;
+  min-height: 80px;
+  background: linear-gradient(to bottom, var(--gold), rgba(201,168,76,0.15));
+  margin: 0 auto;
+  position: relative;
+}
+
+.step-connector::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+
+.step-content {
+  padding: 0.25rem 0 3rem;
+}
+
+.step-content h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+
+.step-content p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.process-step:last-child .step-content { padding-bottom: 0; }
+
+.process-note {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(201,168,76,0.08);
+  border: 1px solid rgba(201,168,76,0.2);
+  padding: 1.25rem 1.75rem;
+  margin-top: 3rem;
+  border-radius: 2px;
+}
+
+.process-note span { font-size: 1.4rem; flex-shrink: 0; }
+
+.process-note p {
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.6;
+}
+
+.process-note strong { color: var(--gold); }
+
+@media (max-width: 600px) {
+  .process { padding: 4rem 1.5rem; }
+  .process-step { grid-template-columns: 50px 1px 1fr; gap: 0 1.25rem; }
+  .step-num { font-size: 2rem; }
+}

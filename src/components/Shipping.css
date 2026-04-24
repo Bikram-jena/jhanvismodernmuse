@@ -1,0 +1,123 @@
+.shipping {
+  padding: 8rem 4rem;
+  background: var(--ivory);
+}
+
+.shipping-inner { max-width: 1280px; margin: 0 auto; }
+
+.shipping-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.shipping-header em { font-style: italic; color: var(--gold-dark); }
+
+.shipping-sub {
+  max-width: 520px;
+  margin: 0 auto;
+  color: var(--warm-grey);
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.shipping-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 3.5rem;
+}
+
+.shipping-zones {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.zone-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 1.5rem;
+  background: var(--white);
+  border: 1px solid rgba(201,168,76,0.15);
+  transition: all 0.3s ease;
+}
+
+.zone-card:hover {
+  border-color: rgba(201,168,76,0.4);
+  transform: translateX(4px);
+  box-shadow: 0 4px 16px rgba(44,40,37,0.07);
+}
+
+.zone-flag { font-size: 1.8rem; line-height: 1; }
+
+.zone-card h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 0.2rem;
+}
+
+.zone-card p {
+  font-size: 0.78rem;
+  color: var(--gold-dark);
+  letter-spacing: 0.05em;
+}
+
+.shipping-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-content: start;
+}
+
+.ship-feat {
+  padding: 1.5rem;
+  background: var(--white);
+  border: 1px solid rgba(201,168,76,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ship-feat:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(44,40,37,0.08);
+}
+
+.ship-feat-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.ship-feat h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 0.5rem;
+}
+
+.ship-feat p {
+  font-size: 0.82rem;
+  color: var(--warm-grey);
+  line-height: 1.7;
+  font-weight: 300;
+}
+
+.shipping-cta {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.shipping-cta p {
+  color: var(--warm-grey);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .shipping { padding: 4rem 1.5rem; }
+  .shipping-content { grid-template-columns: 1fr; gap: 2rem; }
+  .shipping-features { grid-template-columns: 1fr; }
+}
